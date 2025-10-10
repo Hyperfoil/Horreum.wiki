@@ -31,6 +31,7 @@ Here a table summarizing the endpoint that have changed their input/output param
 
 * **Bulk labels management**: You can now add or update multiple schema labels in a single API call to the `POST /api/schema/{schemaId}/labels` and `PUT /api/schema/{schemaId}/labels` endpoints, respectively. This significantly reduces the number of required API requests for managing complex schemas.
 * **Datasets comparison as CSV**: You can now export datasets comparison as CSV file for further analysis.
+* **Datasets computed action event**: A new Action event has been added so that you can get notified when all label values for a dataset are persisted
 
 ## Performance Enhancements
 * The asynchronous process for recalculating datasets and datapoints has been optimized. This results in faster updates when you modify schema labels or trigger a recalculation, providing quicker feedback on your changes.

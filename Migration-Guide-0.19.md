@@ -15,16 +15,16 @@ Here a table summarizing the endpoint URLs that have changed with the new releas
 
 | **Description**             | **Old Version**          | **New Version**                 |
 |-----------------------------|--------------------------|---------------------------------|
-| List datasets by test id    | `/dataset/list/{testId}` | `/dataset/list/byTest/{testId}` |
-| List datasets by run id     | n/a                      | `/dataset/list/byRun/{runId}`   |
+| List datasets by test ID    | `/dataset/list/{testId}` | `/dataset/list/byTest/{testId}` |
+| List datasets by run ID     | n/a                      | `/dataset/list/byRun/{runId}`   |
 | List datasets by schema URI | `/dataset/bySchema`      | `/dataset/list/bySchema`        |
 
 Here a table summarizing the endpoint that have changed their input/output parameters
 
 | **Endpoint**                     | **Param changes**                                             | **Result changes**                     |
 |----------------------------------|---------------------------------------------------------------|----------------------------------------|
-| POST `/schema/{schemaId}/labels` | Takes as input a list of Labels rather than one single entity | Return all ids of the generated labels |
-| PUT `/schema/{schemaId}/labels`  | Takes as input a list of Labels rather than one single entity | Return all ids of the updated labels   |
+| POST `/schema/{schemaId}/labels` | The request body must be a JSON array of `Label` objects.     | Returns a list of the newly created label IDs. |
+| PUT `/schema/{schemaId}/labels`  | The request body must be a JSON array of `Label` objects.     | Returns a list of the updated label IDs.   |
 
 
 ## New Features

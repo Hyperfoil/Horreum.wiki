@@ -29,7 +29,7 @@ Here a table summarizing the endpoint that have changed their input/output param
 
 ## New Features
 
-* Bulk labels management: You can now add or update multiple schema labels in a single API call to the `POST /api/schema/{schemaId}/labels` and `PUT /api/schema/{schemaId}/labels` endpoints, respectively. This significantly reduces the number of required API requests for managing complex schemas.
+* **Bulk labels management**: You can now add or update multiple schema labels in a single API call to the `POST /api/schema/{schemaId}/labels` and `PUT /api/schema/{schemaId}/labels` endpoints, respectively. This significantly reduces the number of required API requests for managing complex schemas.
 
 ## Performance Enhancements
 * The asynchronous process for recalculating datasets and datapoints has been optimized. This results in faster updates when you modify schema labels or trigger a recalculation, providing quicker feedback on your changes.
